@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carousel dengan Navbar di Bawah</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Navbar transparan agar menyatu dengan carousel */
+    .carousel-navbar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(14, 172, 27, 0.6); /* transparansi */
+    }
+    .carousel-navbar .nav-link {
+      color: #fff !important;
+    }
+    .carousel-navbar .nav-link:hover {
+      color: #f8d210 !important; /* efek hover */
+    }
+
+     /* Section style */
+    section {
+      padding: 80px 20px;
+      color: #fff;
+    }
+    #home { background: #007bff; }      /* Biru */
+    #about { background: #28a745; }     /* Hijau */
+    #services { background: #6f42c1; }  /* Ungu */
+    #contact { background: #fd7e14; }   /* Oranye */
+  </style>
+</head>
+<body>
+  
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4npskIwRCMWb2-f1GAZoHSjCeqzfAVZOEHoWHERWxre67oFuFke_o0_tV5lE9bbzrstb1agB0mT7KQVdJDT5ijs7EJx6WzvuzbxEiFYPfU7jFqG5ToN5V6VCLMKRpqquaLOMdH2k=w810-h468-n-k-no" class="d-block w-100" alt="..." width="250">
+      </div>
+      <div class="carousel-item">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4nqKy2zFUbhtwnQCjOJ6wbX7xAv8pEDB2iG_wYangdcCYiK8QrzQCeRABtIXg2OKDz91wimbRWgKgwHBAeemgjYxkBy3bgU9mtOaFUv6NvSVRJWCY2mIroRra0LWm8vif3lveM8=w810-h468-n-k-no" class="d-block w-100" alt="..." width="250">
+      </div>
+      <div class="carousel-item">
+        <img src="Screenshot 2025-09-02 172212.png" class="d-block w-100" alt="..." width="250">
+      </div>
+    </div>
+
+    <!-- Tombol navigasi carousel -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+    <!-- Navbar di bawah carousel -->
+    <nav class="navbar carousel-navbar">
+      <div class="container justify-content-center">
+        <ul class="nav">
+          <li class="nav-item"><a class="nav-link" href="#home">Sejarah Bogor Barat</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Jumlah penduduk</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Kelurahan</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <section id="home">
+    <div class="container">
+      <h2 class="text-center">Sejarah Bogor Barat</h2>
+      <p class="text-start">Kecamatan Bogor Barat (bahasa Sunda: ᮘᮧᮌᮧᮁ ᮊᮥᮜᮧᮔ᮪, translit. Bogor Kulon) adalah sebuah kecamatan di Kota Bogor, Provinsi Jawa Barat, Indonesia.</p>
+      <p>Pada saat awal terbentuk, kecamatan ini hanya terdiri dari 4 kelurahan saja, yaitu: Menteng, Kebon Kalapa (ibu kota kecamatan), Panaragan, dan Ciwaringin.[2]</p>
+      <p>Pada tahun 1995, beberapa wilayah di Kabupaten Bogor dipisahkan dari kabupaten induk dan masuk ke dalam wilayah Kota Bogor, sebagian diantaranya masuk ke dalam wilayah kecamatan ini. Sementara itu, Kelurahan Kebon Kalapa, Panaragan, dan Ciwaringin masuk ke dalam Kecamatan Bogor Tengah.Adapun desa yang dipisahkan dari Kabupaten Bogor dan masuk ke dalam wilayah Kecamatan Bogor Barat adalah:</p>
+      <ol>
+        <li>Desa Semplak</li>
+        <li>Desa Curug</li>
+        <li>Desa Curug Mekar</li>
+        <li>Desa Cilendek Barat</li>
+        <li>Desa Cilendek Timur</li>
+        <li>Desa Pasir Jaya</li>
+        <li>Desa Pasir Kuda</li>
+        <li>Dll.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container text-center">
+      <h2 class="text-center">Jumlah penduduk Kecamatan Bogor Barat</h2>
+      <p class="text-start">Menurut Wikipedia pada tahun 2022 Kecamatan Bogor Barat mempunyai penduduk sebanyak 129.115,luas wilayahnya 11,38 km2 dengan angka tersebut didapat kepadatan sebesar 11.536 P/Km2, berikut merupakan rinciannya:</p>
+      <table class="table table-striped">
+  <thead>
+    <tr>
+      <th scope="col">Kelurahan</th>
+      <th scope="col">Luas Wilayah (Km2)</th>
+      <th scope="col">Populasi (2022)</th>
+      <th scope="col">Kepadatan (P/Km2)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td scope="row">Kelurahan Gunung Batu</td>
+      <td>1,05</td>
+      <td>21.970</td>
+      <td>20.924</td>
+    </tr>
+    <tr>
+      <td scope="row">Kelurahan Loji</td>
+      <td>1,27</td>
+      <td>21.970</td>
+      <td>20.924</td>
+    </tr>
+    <tr>
+      <td scope="row">Kelurahan Sindang Barang</td>
+      <td>1,92</td>
+      <td>20.144</td>
+      <td>10.492</td>
+    </tr>
+    <tr>
+      <td scope="row">Kelurahan Margajaya</td>
+      <td>1,02</td>
+      <td>7.038</td>
+      <td>6.900</td>
+    </tr>
+    <tr>
+      <td scope="row">Kelurahan Bubulak</td>
+      <td>1,95</td>
+      <td>18.078</td>
+      <td>9.271</td>
+    </tr>
+    <tr>
+      <td scope="row">Kelurahan Pasirjaya</td>
+      <td>1,43</td>
+      <td>22.454</td>
+      <td>15.702</td>
+    </tr>
+    <tr>
+      <td scope="row">Kelurahan Pasirkuda</td>
+      <td>1,39</td>
+      <td>7.038</td>
+      <td>6.900</td>
+    </tr>
+    <tr>
+      <td scope="row">Kelurahan Pasirmulya</td>
+      <td>1,35</td>
+      <td>6.126</td>
+      <td>4.538</td>
+    </tr>
+    <tr>
+      <th scope="row">Total kecamatan</th>
+      <th>11,38</th>
+      <th>129.115</th>
+      <th>11.536</th>
+    </tr>
+  </tbody>
+</table>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container text-center">
+      <h2 class="text-center">Nama Kecamatan dan Kode Pos</h2>
+      <p class="text-start">Menurut <a href="https://megapolitan.kompas.com/read/2022/09/23/02150041/daftar-kecamatan-kelurahan-dan-kode-pos-di-bogor?lgn_method=google&google_btn=onetap">Kompas</a> Kecamatan Bogor Barat memiliki 16 kelurahan dengan kode pos yang berbeda beda, berikut merupakan rincian nama Kecamatan dan Kode posnya:</p>
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th>Nama Kelurahan</th>
+            <th>Kode Pos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Balungbangjaya</td>
+            <td>16116</td>
+          </tr>
+          <tr>
+            <td>Bubulak</td>
+            <td>16115</td>
+          </tr>
+          <tr>
+            <td>Cilendek Barat</td>
+            <td>16112</td>
+          </tr>
+          <tr>
+            <td>Cilendek Timur</td>
+            <td>16112</td>
+          </tr>
+          <tr>
+            <td>Curug</td>
+            <td>16113</td>
+          </tr>
+          <tr>
+            <td>Curugmekar</td>
+            <td>16113</td>
+          </tr>
+          <tr>
+            <td>Gunungbatu</td>
+            <td>16118</td>
+          </tr>
+          <tr>
+            <td>Loji</td>
+            <td>16117</td>
+          </tr>
+          <tr>
+            <td>Margajaya</td>
+            <td>16116</td>
+          </tr>
+          <tr>
+            <td>Menteng</td>
+            <td>16111</td>
+          </tr>
+          <tr>
+            <td>Pasirjaya</td>
+            <td>16119</td>
+          </tr>
+          <tr>
+            <td>Pasirkuda</td>
+            <td>16119</td>
+          </tr>
+          <tr>
+            <td>Pasirmulya</td>
+            <td>16119</td>
+          </tr>
+          <tr>
+            <td>Semplak</td>
+            <td>16114</td>
+          </tr>
+          <tr>
+            <td>Sindangbarang</td>
+            <td>16117</td>
+          </tr>
+          <tr>
+            <td>Situgede</td>
+            <td>16115</td>
+          </tr>
+        </tbody>
+      </table>
+  </section>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
